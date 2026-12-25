@@ -9,7 +9,8 @@ type Article = {
   href: string;
 };
 
-const articles: Article[] = [];
+export const articles: Article[] = [];
+export const hasBlogArticles = articles.length > 0;
 
 export default function Blog() {
   return (

@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import { Github, Instagram, Mail, Menu, X, Sun, Moon } from "lucide-react";
+import { hasBlogArticles } from "./Blog";
 
 const navLinks = [
   { label: "HOME", href: "#home" },
@@ -11,7 +12,7 @@ const navLinks = [
   { label: "PROJECTS", href: "#projects" },
   { label: "EXPERIENCE", href: "#experience" },
   { label: "SKILLS", href: "#skills" },
-  { label: "BLOG", href: "#blog" },
+  ...(hasBlogArticles ? [{ label: "BLOG", href: "#blog" }] : []),
   { label: "CERTIFICATE", href: "#certificate" },
   { label: "CONTACT", href: "#contact" },
 ];

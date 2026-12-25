@@ -8,34 +8,12 @@ const projects: Project[] = [
   {
     title: "lorong-kopi",
     description:
-      "Full-featured coffee shop platform with online ordering, admin dashboard and live deployment.",
-    stack: ["Laravel 12", "MySQL", "Tailwind"],
+      "Full-featured coffee shop platform with online ordering, QR table scan, and an admin dashboard for menu and sales reports.",
+    stack: ["Laravel 12", "MySQL", "Tailwind CSS"],
     href: "https://lorongkopi.my.id",
+    image: "/projects/lorong-kopi.webp",
+    imageAlt: "Preview of Lorong Kopi online ordering web app",
     icon: Coffee,
-  },
-  {
-    title: "mta-reservation",
-    description:
-      "Reservation system with scheduling, availability management and clean booking flow.",
-    stack: ["PHP", "MySQL", "JavaScript"],
-    href: "https://kreteksehati.my.id/",
-    icon: Map,
-  },
-  {
-    title: "Tiket-Konser",
-    description:
-      "Ticketing system for concerts with QR code ticket generation and admin dashboard for event management.",
-    stack: ["PHP", "java", "Tailwind"],
-    href: "https://tiket-konser.infinityfreeapp.com/",
-    icon: Gamepad2,
-  },
-  {
-    title: "trip-rajaampat",
-    description:
-      "Tour package booking site for Raja Ampat with QRIS/bank transfer payment proof upload and an admin verification dashboard.",
-    stack: ["PHP", "MySQL", "Vanilla JS"],
-    href: "https://triprajaampat.infinityfreeapp.com/public/",
-    icon: Palmtree,
   },
   {
     title: "rivaria-wedding-organizer",
@@ -43,7 +21,36 @@ const projects: Project[] = [
       "Landing page and company profile for RIVARIA Wedding & Event Organizer serving Cinere and Jabodetabek.",
     stack: ["React", "Vite", "CSS"],
     href: "https://walman-s.github.io/RIVARIA/",
+    repo: "https://github.com/WaLMaN-s/RIVARIA",
+    image: "/projects/rivaria.webp",
+    imageAlt: "Preview of RIVARIA Wedding Organizer landing page",
     icon: Heart,
+  },
+  {
+    title: "mta-reservation",
+    description:
+      "Reservation system with scheduling, availability management, and clean booking flow hosted behind Nginx and Cloudflare Tunnel.",
+    stack: ["Laravel 12", "Livewire", "Filament", "MySQL"],
+    href: "https://kreteksehati.my.id/",
+    icon: Map,
+  },
+  {
+    title: "tiket-konser",
+    description:
+      "Concert ticketing system (PENTAS.HUB) with tiered pricing, payment confirmation, and an admin dashboard with Chart.js analytics.",
+    stack: ["PHP", "MySQL", "Chart.js", "Bootstrap"],
+    href: "https://tiket-konser.infinityfreeapp.com/",
+    repo: "https://github.com/WaLMaN-s/project_tiket",
+    icon: Gamepad2,
+  },
+  {
+    title: "trip-rajaampat",
+    description:
+      "Tour package booking site for Raja Ampat with QRIS/bank transfer payment proof upload and an admin verification dashboard.",
+    stack: ["PHP", "PDO", "MySQL", "Vanilla JS"],
+    href: "https://triprajaampat.infinityfreeapp.com/public/",
+    repo: "https://github.com/WaLMaN-s/trip_rajaampat",
+    icon: Palmtree,
   },
 ];
 

@@ -13,7 +13,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Walman Ss — Full Stack Developer",
+  title: "Faber Walman Sitorus — Full Stack Developer",
   description:
     "Full Stack Developer & Linux Enthusiast. I build modern, secure and scalable web applications with clean architecture, elegant UI and Linux-powered infrastructure.",
 };

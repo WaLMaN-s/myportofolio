@@ -9,7 +9,7 @@ export default function Footer() {
           <Cursor />
         </p>
         <p className="font-mono text-xs text-muted">
-          © {new Date().getFullYear()} Walman Ss — powered by Linux
+          © {new Date().getFullYear()} Faber Walman Sitorus — powered by Linux
         </p>
       </div>
     </footer>

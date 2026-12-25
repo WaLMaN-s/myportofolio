@@ -29,22 +29,6 @@ const categories: Category[] = [
   {
     dir: "mysql",
     items: [
-      { title: "SELECT Statement", file: "certificate-select-statement.pdf" },
-      { title: "Operator Logika", file: "certificate-Oprator_Logika.pdf" },
-      { title: "Mengolah Data Text", file: "certificate-MengelolahDataText.pdf" },
-      { title: "Mengolah Tanggal", file: "certificate-Mengelolah_tanggal.pdf" },
-      {
-        title: "ORDER BY — Mengurutkan Data",
-        file: "certificate-OrderBY_MengurutkanData.pdf",
-      },
-      { title: "Fungsi GROUP BY", file: "certificate-Fungsion _group_by.pdf" },
-      {
-        title: "GROUP BY & HAVING",
-        file: "certificate-group_by_and_having.pdf.pdf",
-      },
-      { title: "SubQuery SQL", file: "certificate-SubQuery_SQL.pdf" },
-      { title: "INNER JOIN & UNION", file: "certificate-InnerJoin_and_UNIONpdf.pdf" },
-      { title: "SQL with AI", file: "certificate- SQLwithAI .pdf" },
       { title: "Data Engineer", file: "certificate-data_enginer.pdf" },
       { title: "SKU Funnel Data Mart", file: "certificate_SKU_Funnel_Data_Mart.pdf" },
       {
@@ -55,15 +39,31 @@ const categories: Category[] = [
         title: "Inventory Data Integration",
         file: "certificate-Inventory_Data_Integration.pdf",
       },
+      { title: "SQL with AI", file: "certificate- SQLwithAI .pdf" },
+      { title: "SubQuery SQL", file: "certificate-SubQuery_SQL.pdf" },
+      { title: "INNER JOIN & UNION", file: "certificate-InnerJoin_and_UNIONpdf.pdf" },
+      {
+        title: "GROUP BY & HAVING",
+        file: "certificate-group_by_and_having.pdf.pdf",
+      },
+      { title: "Fungsi GROUP BY", file: "certificate-Fungsion _group_by.pdf" },
+      {
+        title: "ORDER BY — Mengurutkan Data",
+        file: "certificate-OrderBY_MengurutkanData.pdf",
+      },
+      { title: "Mengolah Tanggal", file: "certificate-Mengelolah_tanggal.pdf" },
+      { title: "Mengolah Data Text", file: "certificate-MengelolahDataText.pdf" },
+      { title: "Operator Logika", file: "certificate-Oprator_Logika.pdf" },
+      { title: "SELECT Statement", file: "certificate-select-statement.pdf" },
     ],
   },
   {
     dir: "python",
     items: [
-      { title: "Python Beginner — Part 1", file: "certificate-_eginerPart1.pdf" },
-      { title: "Python Beginner — Part 2", file: "certificate-beginerPart2.pdf" },
-      { title: "Python Beginner — Part 3", file: "certificate-beginnerPart3.pdf" },
       { title: "Sertifikat Python", file: "python.pdf" },
+      { title: "Python Beginner — Part 3", file: "certificate-beginnerPart3.pdf" },
+      { title: "Python Beginner — Part 2", file: "certificate-beginerPart2.pdf" },
+      { title: "Python Beginner — Part 1", file: "certificate-_eginerPart1.pdf" },
     ],
   },
   {
@@ -80,16 +80,16 @@ const categories: Category[] = [
     dir: "network",
     items: [
       {
-        title: "Fundamental Networking",
-        file: "fundamental_network.pdf",
+        title: "Network for Intermediate",
+        file: "network_for_intermediate.pdf",
       },
       {
         title: "Network for Beginner",
         file: "network_for_beginner.pdf",
       },
       {
-        title: "Network for Intermediate",
-        file: "network_for_intermediate.pdf",
+        title: "Fundamental Networking",
+        file: "fundamental_network.pdf",
       },
     ],
   },

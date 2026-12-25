@@ -4,12 +4,12 @@ import TerminalWindow from "./TerminalWindow";
 
 const categories: { name: string; skills: string[] }[] = [
   { name: "Frontend/", skills: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"] },
-  { name: "Backend/", skills: ["Laravel", "PHP", "Node.js", "REST API", "Auth","Nginx"] },
-  { name: "Linux/", skills: ["Arch & Fedora", "Ubuntu Server", "Bash", "systemd",] },
+  { name: "Backend/", skills: ["Laravel", "PHP", "Node.js", "REST API", "Auth", "Nginx"] },
+  { name: "Linux/", skills: ["Arch & Fedora", "Ubuntu Server", "Bash", "systemd"] },
   { name: "Cloud/", skills: ["Cloudflare", "Vercel", "DNS", "SSL"] },
-  { name: "Database/", skills: ["MySQL","XAMPP","Supabase", "SQLite", "Mariadb"] },
-  { name: "Tools/", skills: ["Git", "tmux", "Figma", "Xampp"] },
-  { name: "DataAnasis/", skills: ["python", "SQL", "R", "preadsheet", "Power BI"] },
+  { name: "Database/", skills: ["MySQL", "MariaDB", "Supabase", "SQLite"] },
+  { name: "Tools/", skills: ["Git", "Docker", "tmux", "Figma", "XAMPP"] },
+  { name: "DataAnalytics/", skills: ["Python", "SQL", "R", "Spreadsheet", "Power BI"] },
 ];
 
 export default function Skills() {

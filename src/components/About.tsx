@@ -5,9 +5,10 @@ import TerminalWindow from "./TerminalWindow";
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 const timeline = [
-  { year: "2025 -  Now", text: "Building full-stack products & Linux infrastructure" },
-  { year: "2024 - 2025", text: "Went deep into backend engineering & DevOps" },
-  { year: "2023        ", text: "Started the journey — first line of code" },
+  { year: "2026 — Now", text: "Building full-stack products & Linux infrastructure" },
+  { year: "2025", text: "Went deep into backend engineering & DevOps" },
+  { year: "2024", text: "Shipped web apps & sharpened PHP, JS, and SQL fundamentals" },
+  { year: "2023", text: "Started the journey — first line of code & Linux install" },
 ];
 
 export default function About() {
@@ -22,7 +23,7 @@ export default function About() {
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={`${BASE_PATH}/profile-dark.jpeg`}
-                  alt="Portrait of Walman Ss"
+                  alt="Portrait of Faber Walman Sitorus"
                   width={1086}
                   height={1448}
                   className="profile-photo-dark absolute inset-0 h-full w-full rounded-2xl border border-border object-cover object-top"
@@ -44,7 +45,7 @@ export default function About() {
                 <span className="rainbow-ink"># </span>About Me
               </h2>
               <p className="mt-4 text-sm leading-relaxed text-muted sm:text-base">
-                I&apos;m Walman, a full stack developer who lives in the
+                I&apos;m Faber Walman, a full stack developer who lives in the
                 terminal. I care about clean architecture, readable code and
                 interfaces that feel effortless. My daily drivers are Linux,
                 Neovim and a tiling window manager — and that mindset of
@@ -62,7 +63,7 @@ export default function About() {
                     key={t.year}
                     className="flex items-baseline justify-center gap-4 font-mono text-sm md:justify-start"
                   >
-                    <span className="shrink-0 text-accent">{t.year}</span>
+                    <span className="w-28 shrink-0 text-left text-accent">{t.year}</span>
                     <span className="text-muted">{t.text}</span>
                   </li>
                 ))}

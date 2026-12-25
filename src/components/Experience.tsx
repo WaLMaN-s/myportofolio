@@ -18,7 +18,7 @@ const entries: TimelineEntry[] = [
     year: "2024",
     title: "Web Developer — Projects & Study",
     description:
-      "Delivered library systems and business websites while deepening fundamentals in PHP, JavaScript and databases.",
+      "Built concert ticketing, tour booking, and business websites while deepening fundamentals in PHP, JavaScript, and databases.",
   },
   {
     year: "2023",

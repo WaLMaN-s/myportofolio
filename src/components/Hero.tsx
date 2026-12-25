@@ -6,14 +6,22 @@ import FolderItem from "./FolderItem";
 import Button from "./Button";
 import Cursor from "./Cursor";
 import AsciiLogo from "./AsciiLogo";
+import { hasBlogArticles } from "./Blog";
 
 const folders = [
   { name: "01_about_me", href: "#about" },
   { name: "02_projects", href: "#projects" },
   { name: "03_experience", href: "#experience" },
   { name: "04_skills", href: "#skills" },
-  { name: "05_blog", href: "#blog" },
-  { name: "06_contact", href: "#contact" },
+  ...(hasBlogArticles ? [{ name: "05_blog", href: "#blog" }] : []),
+  {
+    name: hasBlogArticles ? "06_certificate" : "05_certificate",
+    href: "#certificate",
+  },
+  {
+    name: hasBlogArticles ? "07_contact" : "06_contact",
+    href: "#contact",
+  },
 ];
 
 const container = {
@@ -46,9 +54,9 @@ export default function Hero() {
               </motion.p>
               <motion.h1
                 variants={item}
-                className="mt-2 font-mono text-4xl font-bold tracking-tight text-foreground sm:text-5xl"
+                className="mt-2 font-mono text-3xl font-bold tracking-tight text-foreground sm:text-4xl xl:text-[2.75rem]"
               >
-                Walman Ss
+                Faber Walman Sitorus
                 <Cursor className="ml-2" />
               </motion.h1>
               <motion.p
