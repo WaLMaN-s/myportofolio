@@ -1,6 +1,6 @@
 "use client";
 
-import { Coffee, Heart, Map, Gamepad2, Palmtree } from "lucide-react";
+import { Coffee, Heart, Gamepad2, Palmtree } from "lucide-react";
 import Reveal from "./Reveal";
 import ProjectCard, { type Project } from "./ProjectCard";
 
@@ -25,14 +25,6 @@ const projects: Project[] = [
     image: "/projects/rivaria.webp",
     imageAlt: "Preview of RIVARIA Wedding Organizer landing page",
     icon: Heart,
-  },
-  {
-    title: "mta-reservation",
-    description:
-      "Reservation system with scheduling, availability management, and clean booking flow hosted behind Nginx and Cloudflare Tunnel.",
-    stack: ["Laravel 12", "Livewire", "Filament", "MySQL"],
-    href: "https://kreteksehati.my.id/",
-    icon: Map,
   },
   {
     title: "tiket-konser",
@@ -66,7 +58,7 @@ export default function Projects() {
           <span className="text-accent">ls projects</span>
         </h2>
       </Reveal>
-      <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="mt-8 grid gap-5 sm:grid-cols-2">
         {projects.map((project, i) => (
           <Reveal key={project.title} delay={i * 0.08} className="h-full">
             <ProjectCard project={project} />
