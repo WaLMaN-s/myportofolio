@@ -1,6 +1,6 @@
 "use client";
 
-import { Coffee, Heart, Gamepad2, Palmtree, Layers, MailOpen } from "lucide-react";
+import { Coffee, Heart, Palmtree, Layers, MailOpen } from "lucide-react";
 import Reveal from "./Reveal";
 import ProjectCard, { type Project } from "./ProjectCard";
 
@@ -48,21 +48,14 @@ const projects: Project[] = [
     icon: MailOpen,
   },
   {
-    title: "tiket-konser",
-    description:
-      "Concert ticketing system (PENTAS.HUB) with tiered pricing, payment confirmation, and an admin dashboard with Chart.js analytics.",
-    stack: ["PHP", "MySQL", "Chart.js", "Bootstrap"],
-    href: "https://tiket-konser.infinityfreeapp.com/",
-    repo: "https://github.com/WaLMaN-s/project_tiket",
-    icon: Gamepad2,
-  },
-  {
     title: "trip-rajaampat",
     description:
-      "Tour package booking site for Raja Ampat with QRIS/bank transfer payment proof upload and an admin verification dashboard.",
+      "Tour package booking site for Raja Ampat with interactive Google Maps locations, QRIS/bank transfer payment proof upload, and an admin verification dashboard.",
     stack: ["PHP", "PDO", "MySQL", "Vanilla JS"],
-    href: "https://triprajaampat.infinityfreeapp.com/public/",
+    href: "https://trip-rajaampat.infinityfreeapp.com/trip_rajaampat/public/",
     repo: "https://github.com/WaLMaN-s/trip_rajaampat",
+    image: "/projects/trip-rajaampat.webp",
+    imageAlt: "Preview of Raja Ampat Trip booking website",
     icon: Palmtree,
   },
 ];
