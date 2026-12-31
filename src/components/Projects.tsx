@@ -1,10 +1,21 @@
 "use client";
 
-import { Coffee, Heart, Gamepad2, Palmtree } from "lucide-react";
+import { Coffee, Heart, Gamepad2, Palmtree, Layers } from "lucide-react";
 import Reveal from "./Reveal";
 import ProjectCard, { type Project } from "./ProjectCard";
 
 const projects: Project[] = [
+  {
+    title: "arch-dinamic",
+    description:
+      "Native Rust + GTK4 Dynamic Island and control center for Arch Linux + i3wm (~22–40 MB RAM) with quick settings, audio switcher, screen recording, and media controls.",
+    stack: ["Rust", "GTK4", "Arch Linux", "i3"],
+    href: "https://walman-s.github.io/arch-dinamic/",
+    repo: "https://github.com/WaLMaN-s/arch-island/tree/feat/native-gtk",
+    image: "/projects/arch-dinamic.webp",
+    imageAlt: "Preview of Arch-dinamic v2 landing page",
+    icon: Layers,
+  },
   {
     title: "lorong-kopi",
     description:
@@ -58,7 +69,7 @@ export default function Projects() {
           <span className="text-accent">ls projects</span>
         </h2>
       </Reveal>
-      <div className="mt-8 grid gap-5 sm:grid-cols-2">
+      <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {projects.map((project, i) => (
           <Reveal key={project.title} delay={i * 0.08} className="h-full">
             <ProjectCard project={project} />
