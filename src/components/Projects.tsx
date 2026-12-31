@@ -43,7 +43,7 @@ const projects: Project[] = [
       "Wedding Invitation Management System on Google Apps Script, Sheets, and Drive — personalized guest links, 10 themes, WhatsApp invites, RSVP tracking, and QR check-in.",
     stack: ["Apps Script", "Google Sheets", "Chart.js", "HTML/JS"],
     image: "/projects/undangan-nikah.webp",
-    imageAlt: "Preview of Undangan Nikah Dark Boho wedding invitation theme",
+    imageAlt: "Preview of Undangan Nikah admin dashboard overview",
     statusLabel: "Private Repo · Demo on Request",
     icon: MailOpen,
   },
