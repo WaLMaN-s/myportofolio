@@ -69,8 +69,9 @@ export default function Hero() {
                 variants={item}
                 className="mt-5 max-w-xl text-sm leading-relaxed text-muted sm:text-base"
               >
-                I build modern, secure and scalable web applications with clean
-                architecture, elegant UI and Linux-powered infrastructure.
+                Information Systems student at Universitas Gunadarma building
+                full-stack PHP &amp; Laravel web apps and running them on Ubuntu
+                Server, Nginx, and Cloudflare Tunnel.
               </motion.p>
               <motion.div
                 variants={item}

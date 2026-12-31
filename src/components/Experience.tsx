@@ -6,25 +6,25 @@ const entries: TimelineEntry[] = [
     year: "2026 — Now",
     title: "Full Stack Developer — Freelance",
     description:
-      "Designing and shipping production web apps end-to-end: Laravel & Next.js frontends, REST APIs, MySQL, and deployment on Linux servers.",
+      "Building and deploying Laravel 12 & Next.js apps end-to-end — including Lorong Kopi (lorongkopi.my.id), Nginx virtual hosts, PHP-FPM, and Cloudflare Tunnel.",
   },
   {
     year: "2025",
-    title: "Backend & DevOps Focus",
+    title: "Backend & Linux Server Focus",
     description:
-      "Built reservation and management systems, hardened Linux VPS deployments, automated workflows with shell scripting.",
+      "Focused on reservation systems, MySQL/MariaDB schemas, file permission hardening, and troubleshooting production downtime without data loss.",
   },
   {
     year: "2024",
-    title: "Web Developer — Projects & Study",
+    title: "Web Projects & Coursework",
     description:
-      "Built concert ticketing, tour booking, and business websites while deepening fundamentals in PHP, JavaScript, and databases.",
+      "Shipped concert ticketing (PENTAS.HUB), tour booking (Trip Raja Ampat), and small business sites with PHP, JavaScript, and SQL.",
   },
   {
     year: "2023",
-    title: "The Beginning",
+    title: "Started Coding & Linux",
     description:
-      "First line of code and first Linux install. Fell in love with the terminal and never looked back.",
+      "Entered Information Systems at Universitas Gunadarma, wrote my first PHP/SQL pages, and moved my laptop to Linux.",
   },
 ];
 

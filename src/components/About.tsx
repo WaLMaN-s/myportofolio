@@ -4,11 +4,13 @@ import TerminalWindow from "./TerminalWindow";
 
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
-const timeline = [
-  { year: "2026 — Now", text: "Building full-stack products & Linux infrastructure" },
-  { year: "2025", text: "Went deep into backend engineering & DevOps" },
-  { year: "2024", text: "Shipped web apps & sharpened PHP, JS, and SQL fundamentals" },
-  { year: "2023", text: "Started the journey — first line of code & Linux install" },
+const specs = [
+  { key: "os", value: "Arch Linux" },
+  { key: "wm", value: "i3" },
+  { key: "shell", value: "fish" },
+  { key: "campus", value: "Gunadarma · S1 SI (GPA 3.69)" },
+  { key: "location", value: "Cilandak, South Jakarta" },
+  { key: "servers", value: "Ubuntu · Nginx · Cloudflare" },
 ];
 
 export default function About() {
@@ -26,7 +28,7 @@ export default function About() {
                   alt="Portrait of Faber Walman Sitorus"
                   width={1086}
                   height={1448}
-                  className="profile-photo-dark absolute inset-0 h-full w-full rounded-2xl border border-border object-cover object-top"
+                  className="profile-photo-dark absolute inset-0 h-full w-full rounded-md border border-border object-cover object-top"
                 />
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
@@ -35,7 +37,7 @@ export default function About() {
                   aria-hidden="true"
                   width={1086}
                   height={1448}
-                  className="profile-photo-light absolute inset-0 h-full w-full rounded-2xl border border-border object-cover object-top"
+                  className="profile-photo-light absolute inset-0 h-full w-full rounded-md border border-border object-cover object-top"
                 />
               </div>
             </div>
@@ -45,31 +47,28 @@ export default function About() {
                 <span className="rainbow-ink"># </span>About Me
               </h2>
               <p className="mt-4 text-sm leading-relaxed text-muted sm:text-base">
-                I&apos;m Faber Walman, a full stack developer who lives in the
-                terminal. I care about clean architecture, readable code and
-                interfaces that feel effortless. My daily drivers are Linux,
-                Neovim and a tiling window manager — and that mindset of
-                minimalism and control carries into everything I build.
+                I&apos;m Faber Walman, a 7th-semester Information Systems
+                student based in Cilandak, South Jakarta. Most of my time goes
+                into building web apps with PHP, Laravel, and MySQL, then
+                deploying and maintaining them on Linux servers.
               </p>
               <p className="mt-3 text-sm leading-relaxed text-muted sm:text-base">
-                From designing APIs and databases to deploying on
-                Linux-powered servers, I enjoy owning the whole stack
-                end-to-end.
+                I like knowing what runs underneath the framework — from
+                database schemas and Nginx sockets to tracking down a live
+                server issue without losing data.
               </p>
 
-              <ul className="mt-8 flex flex-col gap-3">
-                {timeline.map((t) => (
-                  <li
-                    key={t.year}
-                    className="flex items-baseline justify-center gap-4 font-mono text-sm md:justify-start"
-                  >
-                    <span className="w-28 shrink-0 text-left text-accent">{t.year}</span>
-                    <span className="text-muted">{t.text}</span>
-                  </li>
+              {/* fastfetch-style real setup & info */}
+              <dl className="mt-7 grid gap-x-8 gap-y-2 border-t border-border pt-5 text-left font-mono text-xs sm:grid-cols-2 sm:text-sm">
+                {specs.map(({ key, value }) => (
+                  <div key={key} className="flex gap-3">
+                    <dt className="w-20 shrink-0 text-accent">{key}</dt>
+                    <dd className="min-w-0 truncate text-muted">{value}</dd>
+                  </div>
                 ))}
-              </ul>
+              </dl>
 
-              <SocialLinks className="mt-8 justify-center md:justify-start" />
+              <SocialLinks className="mt-7 justify-center md:justify-start" />
             </div>
           </div>
         </TerminalWindow>

@@ -15,7 +15,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Faber Walman Sitorus — Full Stack Developer",
   description:
-    "Full Stack Developer & Linux Enthusiast. I build modern, secure and scalable web applications with clean architecture, elegant UI and Linux-powered infrastructure.",
+    "Information Systems student at Universitas Gunadarma building PHP & Laravel web apps deployed on Ubuntu Server, Nginx, and Cloudflare Tunnel.",
 };
 
 const themeInit = `(function(){try{var t=localStorage.getItem("theme");if(t==="light")document.documentElement.setAttribute("data-theme","light");}catch(e){}})();`;

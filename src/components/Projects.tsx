@@ -8,7 +8,7 @@ const projects: Project[] = [
   {
     title: "lorong-kopi",
     description:
-      "Full-featured coffee shop platform with online ordering, QR table scan, and an admin dashboard for menu and sales reports.",
+      "Coffee shop online ordering platform with QR table scan, cart checkout, and an admin dashboard for menu and sales reports — live on Nginx and MySQL.",
     stack: ["Laravel 12", "MySQL", "Tailwind CSS"],
     href: "https://lorongkopi.my.id",
     image: "/projects/lorong-kopi.webp",
