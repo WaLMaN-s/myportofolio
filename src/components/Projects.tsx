@@ -1,6 +1,6 @@
 "use client";
 
-import { Coffee, Heart, Gamepad2, Palmtree, Layers } from "lucide-react";
+import { Coffee, Heart, Gamepad2, Palmtree, Layers, MailOpen } from "lucide-react";
 import Reveal from "./Reveal";
 import ProjectCard, { type Project } from "./ProjectCard";
 
@@ -36,6 +36,16 @@ const projects: Project[] = [
     image: "/projects/rivaria.webp",
     imageAlt: "Preview of RIVARIA Wedding Organizer landing page",
     icon: Heart,
+  },
+  {
+    title: "undangan-nikah",
+    description:
+      "Wedding Invitation Management System on Google Apps Script, Sheets, and Drive — personalized guest links, 10 themes, WhatsApp invites, RSVP tracking, and QR check-in.",
+    stack: ["Apps Script", "Google Sheets", "Chart.js", "HTML/JS"],
+    image: "/projects/undangan-nikah.webp",
+    imageAlt: "Preview of Undangan Nikah Dark Boho wedding invitation theme",
+    statusLabel: "Private Repo · Demo on Request",
+    icon: MailOpen,
   },
   {
     title: "tiket-konser",

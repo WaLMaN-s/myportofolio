@@ -9,16 +9,47 @@ export type Project = {
   title: string;
   description: string;
   stack: string[];
-  href: string;
+  href?: string;
   repo?: string;
   image?: string;
   imageAlt?: string;
+  statusLabel?: string;
   icon: LucideIcon;
 };
 
 export default function ProjectCard({ project }: { project: Project }) {
-  const { title, description, stack, href, repo, image, imageAlt, icon: Icon } =
-    project;
+  const {
+    title,
+    description,
+    stack,
+    href,
+    repo,
+    image,
+    imageAlt,
+    statusLabel,
+    icon: Icon,
+  } = project;
+
+  const previewBody = image ? (
+    /* eslint-disable-next-line @next/next/no-img-element */
+    <img
+      src={`${BASE_PATH}${image}`}
+      alt={imageAlt ?? `${title} preview`}
+      loading="lazy"
+      className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+    />
+  ) : (
+    <div className="ascii-stage relative flex h-full w-full flex-col items-center justify-center gap-2 text-muted">
+      <span className="flex h-12 w-12 items-center justify-center rounded-xl border border-border bg-card text-accent">
+        <Icon size={22} aria-hidden="true" />
+      </span>
+      <span className="font-mono text-[11px] opacity-80">
+        {href
+          ? href.replace(/^https?:\/\//, "").replace(/\/$/, "")
+          : (statusLabel ?? "private project")}
+      </span>
+    </div>
+  );
 
   return (
     <motion.article
@@ -26,33 +57,25 @@ export default function ProjectCard({ project }: { project: Project }) {
       transition={{ duration: 0.25 }}
       className="group flex h-full flex-col overflow-hidden rounded-xl border border-border bg-card transition-colors duration-300 hover:border-accent/60 hover:shadow-[0_0_24px_rgba(34,197,94,0.08)]"
     >
-      <a
-        href={href}
-        target="_blank"
-        rel="noopener noreferrer"
-        tabIndex={-1}
-        aria-hidden="true"
-        className="relative block aspect-[16/10] w-full overflow-hidden border-b border-border bg-background"
-      >
-        {image ? (
-          /* eslint-disable-next-line @next/next/no-img-element */
-          <img
-            src={`${BASE_PATH}${image}`}
-            alt={imageAlt ?? `${title} preview`}
-            loading="lazy"
-            className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
-          />
-        ) : (
-          <div className="ascii-stage relative flex h-full w-full flex-col items-center justify-center gap-2 text-muted">
-            <span className="flex h-12 w-12 items-center justify-center rounded-xl border border-border bg-card text-accent">
-              <Icon size={22} aria-hidden="true" />
-            </span>
-            <span className="font-mono text-[11px] opacity-80">
-              {href.replace(/^https?:\/\//, "").replace(/\/$/, "")}
-            </span>
-          </div>
-        )}
-      </a>
+      {href ? (
+        <a
+          href={href}
+          target="_blank"
+          rel="noopener noreferrer"
+          tabIndex={-1}
+          aria-hidden="true"
+          className="relative block aspect-[16/10] w-full overflow-hidden border-b border-border bg-background"
+        >
+          {previewBody}
+        </a>
+      ) : (
+        <div
+          aria-hidden="true"
+          className="relative block aspect-[16/10] w-full overflow-hidden border-b border-border bg-background"
+        >
+          {previewBody}
+        </div>
+      )}
 
       <div className="flex flex-1 flex-col p-5">
         <div className="flex items-center justify-between gap-2">
@@ -64,11 +87,13 @@ export default function ProjectCard({ project }: { project: Project }) {
               {title}
             </h3>
           </div>
-          <ArrowUpRight
-            size={16}
-            className="shrink-0 text-muted opacity-0 transition-opacity duration-200 group-hover:opacity-100"
-            aria-hidden="true"
-          />
+          {href && (
+            <ArrowUpRight
+              size={16}
+              className="shrink-0 text-muted opacity-0 transition-opacity duration-200 group-hover:opacity-100"
+              aria-hidden="true"
+            />
+          )}
         </div>
         <p className="mt-3 flex-1 text-sm leading-relaxed text-muted">
           {description}
@@ -84,15 +109,21 @@ export default function ProjectCard({ project }: { project: Project }) {
           ))}
         </ul>
         <div className="mt-5 flex flex-wrap items-center gap-2.5">
-          <a
-            href={href}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="rainbow-box inline-flex w-fit items-center gap-2 rounded-md border px-4 py-2 font-mono text-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-          >
-            <span aria-hidden="true">&gt;</span>
-            View Project
-          </a>
+          {href ? (
+            <a
+              href={href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rainbow-box inline-flex w-fit items-center gap-2 rounded-md border px-4 py-2 font-mono text-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+            >
+              <span aria-hidden="true">&gt;</span>
+              View Project
+            </a>
+          ) : (
+            <span className="inline-flex w-fit items-center gap-2 rounded-md border border-border bg-background px-4 py-2 font-mono text-xs text-muted">
+              {statusLabel ?? "Private Repo"}
+            </span>
+          )}
           {repo && (
             <a
               href={repo}
