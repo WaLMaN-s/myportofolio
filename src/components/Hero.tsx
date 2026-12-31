@@ -89,7 +89,10 @@ export default function Hero() {
           </motion.div>
         </TerminalWindow>
 
-        <TerminalWindow title="walman@portfolio:~$ ls -a" className="h-fit">
+        <TerminalWindow
+          title="walman@portfolio:~$ ls -a"
+          className="hidden h-fit lg:block"
+        >
           <p className="mb-3 font-mono text-xs text-muted">
             <span className="rainbow-ink">$</span> ls -a ./sections
           </p>
