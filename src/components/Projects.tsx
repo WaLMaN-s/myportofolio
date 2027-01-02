@@ -12,7 +12,7 @@ const projects: Project[] = [
     stack: ["Next.js 16", "Laravel 13", "Sanctum", "Midtrans"],
     href: "https://ruangnalarkita.web.id/",
     image: "/projects/ruang-nalar.webp",
-    imageAlt: "RuangNalarKita logo",
+    imageAlt: "Preview of RuangNalarKita dashboard",
     icon: GraduationCap,
   },
   {
