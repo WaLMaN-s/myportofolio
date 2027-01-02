@@ -1,10 +1,20 @@
 "use client";
 
-import { Coffee, Heart, Palmtree, Layers, MailOpen } from "lucide-react";
+import { Coffee, GraduationCap, Heart, Palmtree, Layers, MailOpen } from "lucide-react";
 import Reveal from "./Reveal";
 import ProjectCard, { type Project } from "./ProjectCard";
 
 const projects: Project[] = [
+  {
+    title: "ruangnalarkita",
+    description:
+      "Indonesian CAT exam prep platform for CPNS & PPPK (TWK, TIU, TKP, SKB) with slide-based lessons, server-authoritative tryout timer, Excel bulk import, and Midtrans billing.",
+    stack: ["Next.js 16", "Laravel 13", "Sanctum", "Midtrans"],
+    href: "https://ruangnalarkita.web.id/",
+    image: "/projects/ruang-nalar.webp",
+    imageAlt: "Preview of RuangNalarKita landing page",
+    icon: GraduationCap,
+  },
   {
     title: "arch-dinamic",
     description:
