@@ -15,6 +15,7 @@ export type Project = {
   image?: string;
   imageAlt?: string;
   statusLabel?: string;
+  details?: string[];
   icon: LucideIcon;
 };
 
@@ -28,11 +29,13 @@ export default function ProjectCard({ project }: { project: Project }) {
     image,
     imageAlt,
     statusLabel,
+    details,
     icon: Icon,
   } = project;
 
   const [zoomOpen, setZoomOpen] = useState(false);
-  const canZoom = !href && Boolean(image);
+  const hasModal = !href && Boolean(image || details?.length);
+  const canZoom = hasModal;
 
   useEffect(() => {
     if (!zoomOpen) return;
@@ -141,6 +144,18 @@ export default function ProjectCard({ project }: { project: Project }) {
           </div>
           <p className="mt-3 flex-1 text-sm leading-relaxed text-muted">
             {description}
+            {details && details.length > 0 && canZoom && (
+              <>
+                {" "}
+                <button
+                  type="button"
+                  onClick={() => setZoomOpen(true)}
+                  className="font-mono text-xs text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-accent-hover hover:decoration-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                >
+                  Details
+                </button>
+              </>
+            )}
           </p>
           <ul className="mt-4 flex flex-wrap gap-2">
             {stack.map((tech) => (
@@ -170,7 +185,7 @@ export default function ProjectCard({ project }: { project: Project }) {
                 className="rainbow-box inline-flex w-fit items-center gap-2 rounded-md border px-4 py-2 font-mono text-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
               >
                 <ZoomIn size={13} aria-hidden="true" />
-                Preview Image
+                {details && details.length > 0 ? "View Details" : "Preview Image"}
               </button>
             ) : (
               <span className="inline-flex w-fit items-center gap-2 rounded-md border border-border bg-background px-4 py-2 font-mono text-xs text-muted">
@@ -217,16 +232,16 @@ export default function ProjectCard({ project }: { project: Project }) {
               animate={{ scale: 1, opacity: 1 }}
               exit={{ scale: 0.96, opacity: 0 }}
               transition={{ duration: 0.2, ease: "easeOut" }}
-              className="w-full max-w-5xl overflow-hidden rounded-md border border-border bg-card shadow-[0_8px_40px_rgba(0,0,0,0.45)]"
+              className="flex max-h-[90vh] w-full max-w-5xl flex-col overflow-hidden rounded-md border border-border bg-card shadow-[0_8px_40px_rgba(0,0,0,0.45)]"
             >
-              <div className="flex items-center justify-between gap-3 border-b border-border bg-background/60 px-4 py-2.5">
+              <div className="flex shrink-0 items-center justify-between gap-3 border-b border-border bg-background/60 px-4 py-2.5">
                 <div className="flex min-w-0 items-center gap-2">
                   <span
                     aria-hidden="true"
                     className="h-2.5 w-1 shrink-0 rounded-[1px] bg-accent"
                   />
                   <span className="truncate font-mono text-xs text-foreground">
-                    {title} — preview
+                    {title} — {details?.length ? "details" : "preview"}
                   </span>
                 </div>
                 <div className="flex shrink-0 items-center gap-3">
@@ -246,12 +261,42 @@ export default function ProjectCard({ project }: { project: Project }) {
                   </button>
                 </div>
               </div>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={`${BASE_PATH}${image}`}
-                alt={imageAlt ?? `${title} preview`}
-                className="max-h-[78vh] w-full bg-background object-contain"
-              />
+              <div className="overflow-y-auto">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={`${BASE_PATH}${image}`}
+                  alt={imageAlt ?? `${title} preview`}
+                  className={`${
+                    details?.length ? "max-h-[55vh]" : "max-h-[78vh]"
+                  } w-full bg-background object-contain`}
+                />
+                {details && details.length > 0 && (
+                  <div className="border-t border-border bg-card p-5 sm:p-6">
+                    <p className="font-mono text-xs text-accent">
+                      <span className="text-muted">$</span> cat features.md
+                    </p>
+                    <p className="mt-2 text-sm leading-relaxed text-muted">
+                      {description}
+                    </p>
+                    <ul className="mt-4 grid gap-2 sm:grid-cols-2">
+                      {details.map((item) => (
+                        <li
+                          key={item}
+                          className="flex items-start gap-2 text-sm leading-relaxed text-foreground/90"
+                        >
+                          <span
+                            aria-hidden="true"
+                            className="mt-0.5 shrink-0 font-mono text-xs text-accent"
+                          >
+                            &gt;
+                          </span>
+                          <span>{item}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+              </div>
             </motion.div>
           </motion.div>
         )}
