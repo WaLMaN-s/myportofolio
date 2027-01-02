@@ -10,7 +10,7 @@ const specs = [
   { key: "shell", value: "fish" },
   { key: "campus", value: "Gunadarma · S1 SI (GPA 3.69)" },
   { key: "location", value: "Cilandak, South Jakarta" },
-  { key: "servers", value: "Ubuntu · Nginx · Cloudflare" },
+  { key: "servers", value: "Ubuntu · Nginx · Docker · Cloudflare" },
 ];
 
 export default function About() {
@@ -49,13 +49,15 @@ export default function About() {
               <p className="mt-4 text-sm leading-relaxed text-muted sm:text-base">
                 I&apos;m Faber Walman, a 7th-semester Information Systems
                 student based in Cilandak, South Jakarta. Most of my time goes
-                into building web apps with PHP, Laravel, and MySQL, then
+                into building web apps with Laravel, Next.js, and MySQL, plus
+                Rust tools for Linux desktop and home networking — from Arch
+                Linux + i3 utilities to self-hosted DNS monitoring — then
                 deploying and maintaining them on Linux servers.
               </p>
               <p className="mt-3 text-sm leading-relaxed text-muted sm:text-base">
                 I like knowing what runs underneath the framework — from
-                database schemas and Nginx sockets to tracking down a live
-                server issue without losing data.
+                database schemas, Nginx sockets, and OpenWrt DNS routing to
+                tracking down a live server issue without losing data.
               </p>
 
               {/* fastfetch-style real setup & info */}

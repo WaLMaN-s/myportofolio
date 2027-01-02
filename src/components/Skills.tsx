@@ -3,12 +3,12 @@ import Reveal from "./Reveal";
 import TerminalWindow from "./TerminalWindow";
 
 const categories: { name: string; skills: string[] }[] = [
-  { name: "Frontend/", skills: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"] },
-  { name: "Backend/", skills: ["Laravel", "PHP", "Node.js", "REST API", "Auth", "Nginx"] },
-  { name: "Linux/", skills: ["Arch & Fedora", "Ubuntu Server", "Bash", "systemd"] },
-  { name: "Cloud/", skills: ["Cloudflare", "Vercel", "DNS", "SSL"] },
-  { name: "Database/", skills: ["MySQL", "MariaDB", "Supabase", "SQLite"] },
-  { name: "Tools/", skills: ["Git", "Docker", "tmux", "Figma", "XAMPP"] },
+  { name: "Frontend/", skills: ["React", "Next.js", "TypeScript", "Vite", "Tailwind CSS", "Chart.js", "Framer Motion"] },
+  { name: "Backend/", skills: ["Laravel", "PHP", "Rust", "Axum", "WebSocket", "Node.js", "REST API", "Sanctum", "Midtrans", "Nginx"] },
+  { name: "Linux/", skills: ["Arch & Fedora", "i3wm", "GTK4", "Ubuntu Server", "Bash", "systemd"] },
+  { name: "Cloud & Network/", skills: ["Cloudflare", "Vercel", "OpenWrt", "AdGuard Home", "DNS", "SSL"] },
+  { name: "Database/", skills: ["MySQL", "MariaDB", "SQLite", "Supabase"] },
+  { name: "Tools & Automation/", skills: ["Git", "Docker", "Telegram Bot", "Apps Script", "Google Sheets", "tmux", "Figma", "XAMPP"] },
   { name: "DataAnalytics/", skills: ["Python", "SQL", "R", "Spreadsheet", "Power BI"] },
 ];
 
