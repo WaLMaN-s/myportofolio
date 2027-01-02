@@ -1,6 +1,6 @@
 "use client";
 
-import { Coffee, GraduationCap, Heart, Palmtree, Layers, MailOpen } from "lucide-react";
+import { Coffee, GraduationCap, Heart, Palmtree, Layers, MailOpen, Wifi } from "lucide-react";
 import Reveal from "./Reveal";
 import ProjectCard, { type Project } from "./ProjectCard";
 
@@ -25,6 +25,17 @@ const projects: Project[] = [
     image: "/projects/arch-dinamic.webp",
     imageAlt: "Preview of Arch-dinamic v2 landing page",
     icon: Layers,
+  },
+  {
+    title: "wifi-monitor",
+    description:
+      "Self-hosted DNS activity monitor for home WiFi using OpenWrt, AdGuard Home, Rust (Axum + SQLite), React, and a Telegram alert bot with real-time WebSocket feed and category detection.",
+    stack: ["Rust", "Axum", "React", "AdGuard Home", "SQLite"],
+    repo: "https://github.com/WaLMaN-s/wifi-monitor",
+    image: "/projects/wifi-monitor.webp",
+    imageAlt: "Architecture diagram of WiFi Monitor with OpenWrt, Raspberry Pi, AdGuard Home, and Rust backend",
+    statusLabel: "Self-Hosted · Local Network",
+    icon: Wifi,
   },
   {
     title: "lorong-kopi",
