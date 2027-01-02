@@ -29,7 +29,7 @@ const projects: Project[] = [
   {
     title: "wifi-monitor",
     description:
-      "Self-hosted DNS activity monitor for home WiFi using OpenWrt, AdGuard Home, Rust (Axum + SQLite), React, and a Telegram alert bot with real-time WebSocket feed and category detection.",
+      "Self-hosted DNS & server health monitor for home WiFi (OpenWrt, AdGuard Home, Rust/Axum, SQLite, React). Live per-device DNS feed (<5s via WebSocket), MAC/IP & random-MAC detection, server/service status tracking, auto category alerts (gambling, adult, malware), CSV export & 30-day retention, and an interactive Telegram bot (/status, /perangkat, /hariini, /alert, /cari).",
     stack: ["Rust", "Axum", "React", "AdGuard Home", "SQLite"],
     repo: "https://github.com/WaLMaN-s/wifi-monitor",
     image: "/projects/wifi-monitor.webp",
